@@ -24,13 +24,14 @@ At Ada Tech School I build web apps end to end: interfaces in JavaScript and Rea
 <p><img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,python,git,github,docker,vitest" alt="HTML, CSS, JavaScript, React, Node.js, Express, Python, Git, GitHub, Docker, Vitest"></p>
 
 Also: SQL · REST APIs · responsive design · unit testing · agile
-
+<!--
 ## 🚀 Projects
 
 - **[adataviz](https://github.com/Sashimye/adataviz-Sashimye)**: shows Paris's public toilets using the OpenData Paris API
 - **[QuizLoop](https://github.com/Sashimye/QuizLoop)**: quiz site to review what I've learned in each language
 - **[PomodoroTimer](https://github.com/Sashimye/PomodoroTimer)**: vanilla JavaScript timer with start/pause, reset, settings and a responsive design
 - **[flexbox-visualizer](https://github.com/Sashimye/flexbox-visualizer)**: interactive tool for learning CSS Flexbox, with buttons that change a layout in real time
+-->
 
 ## 🎻 Outside of code
 
