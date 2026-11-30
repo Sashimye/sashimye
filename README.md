@@ -35,4 +35,4 @@ Also: SQL · REST APIs · responsive design · unit testing · agile
 
 ## 🎻 Outside of code
 
-10 years of violin and solo baroque singing: I trained at the Centre de musique baroque de Versailles and sang a solo under Sir John Eliot Gardiner at the Palace of Versailles.
+10 years of violin and solo baroque singing: I trained at the Centre de musique baroque de Versailles and sang a solo under Sir John Eliot Gardiner at the Palace of Versailles. 
