@@ -22,8 +22,9 @@ At Ada Tech School I build web apps end to end: interfaces in JavaScript and Rea
 ## 🛠️ Tech stack
 
 <p><img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,python,git,github,docker,vitest" alt="HTML, CSS, JavaScript, React, Node.js, Express, Python, Git, GitHub, Docker, Vitest"></p>
-
+<!--
 Also: SQL · REST APIs · responsive design · unit testing · agile
+-->
 <!--
 ## 🚀 Projects
 
@@ -35,4 +36,4 @@ Also: SQL · REST APIs · responsive design · unit testing · agile
 
 ## 🎻 Outside of code
 
-10 years of violin and solo baroque singing: I trained at the Centre de musique baroque de Versailles and sang a solo under Sir John Eliot Gardiner at the Palace of Versailles. 
+10 years of violin and solo baroque singing: I trained at the Centre de musique baroque de Versailles and sang a solo under Sir John Eliot Gardiner at the Palace of Versailles.
