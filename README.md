@@ -13,7 +13,7 @@
 
 > [!IMPORTANT]
 > **🎯 Looking for a work-study contract (*alternance*) in full-stack web development**<br>
-> 12 or 24 months · available now · Paris / Île-de-France, hybrid or remote welcome · RNCP level 6 programme (Bachelor's level)
+> 12 or 24 months · available Q1 2027 · Paris / Île-de-France, hybrid or remote welcome · RNCP level 6 programme (Bachelor's level)
 
 ## 👋 About me
 
